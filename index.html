@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FocusFlow - Study Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>FocusFlow 🌸</h1>
+        <p class="subtitle">Plan. Focus. Achieve.</p>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter your study task...">
+            
+            <select id="moodSelect">
+                <option value="Focused">Focused</option>
+                <option value="Happy">Happy</option>
+                <option value="Tired">Tired</option>
+                <option value="Motivated">Motivated</option>
+            </select>
+
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <div class="stats">
+            <p>Total Tasks: <span id="totalTasks">0</span></p>
+            <p>Completed: <span id="completedTasks">0</span></p>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
